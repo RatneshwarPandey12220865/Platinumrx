@@ -1,0 +1,12 @@
+node_modules/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/allure-results/
+/allure-report/
+test-results.json
+junit-results.xml
+*.log
+.env
+.DS_Store
+package-lock.json
